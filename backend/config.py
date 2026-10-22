@@ -3,7 +3,7 @@ from functools import lru_cache
 
 
 class Settings(BaseSettings):
-    DATABASE_URL: str = "postgresql://postgres:password@localhost:5433/backtesting"
+    DATABASE_URL: str = "postgresql://postgres:password@localhost:5432/backtesting"
     CORS_ORIGINS: list[str] = ["http://localhost:5173", "http://localhost:3000"]
     DEBUG: bool = True
 
